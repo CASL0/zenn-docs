@@ -446,6 +446,11 @@
     "@azure/msal-common" "16.15.0"
     jsonwebtoken "^9.0.0"
 
+"@mediabunny/aac-encoder@^1.66.0":
+  version "1.66.5"
+  resolved "https://registry.yarnpkg.com/@mediabunny/aac-encoder/-/aac-encoder-1.66.5.tgz#0b7d702407cff71bdbe28bb3775c79301053611a"
+  integrity sha512-yXzNzlaYFVvhssuh4c6jMq0fbTMPiWTg5+6/Q1FkJ2H9ds7yXqM2597vFKb0YJh2jsQhTRFdpJp5L28Gxd3bHg==
+
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
   resolved "https://registry.yarnpkg.com/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz#7619c2eb21b25483f6d167548b4cfd5a7488c3d5"
@@ -740,6 +745,23 @@
   integrity sha512-vIChWdVG3LG1SMxEvI/AK+FWJthlrqlTu7fbrlywTkkaONwk/UAGaULXRlf8vkzFBLVm0zkMdCquhL5aOjhXPQ==
   dependencies:
     "@types/ms" "*"
+
+"@types/dom-mediacapture-transform@^0.1.11":
+  version "0.1.12"
+  resolved "https://registry.yarnpkg.com/@types/dom-mediacapture-transform/-/dom-mediacapture-transform-0.1.12.tgz#82fdc7aa2eb97a7a73e2df774080068bef2e599b"
+  integrity sha512-d7/QsLRwF864A5mgIM/YrfiglHoYn7zgCcAoJgW404r+2DwnNr7EBbLnCWpmOMgH8y0te73L1AV6H1bmauaWFw==
+  dependencies:
+    "@types/dom-webcodecs" "*"
+
+"@types/dom-webcodecs@*":
+  version "0.1.19"
+  resolved "https://registry.yarnpkg.com/@types/dom-webcodecs/-/dom-webcodecs-0.1.19.tgz#46479c9f47fb0024b762aa38987b38e3c31ac650"
+  integrity sha512-+yFUIDUaASFz0vQpWBErPxun/Lb+F0TdrlTsj50gm7K797YzEx2TmV6fEiwciHyFNghlZYPgQXH5qRcwMHcJFQ==
+
+"@types/dom-webcodecs@0.1.13":
+  version "0.1.13"
+  resolved "https://registry.yarnpkg.com/@types/dom-webcodecs/-/dom-webcodecs-0.1.13.tgz#d8be5da4f01b20721307b08ad2cca903ccf4f47f"
+  integrity sha512-O5hkiFIcjjszPIYyUSyvScyvrBoV3NOEEZx/pMlsu44TKzWNkLVBBxnxJz42in5n3QIolYOcBYFCPZZ0h8SkwQ==
 
 "@types/hast@^3.0.0", "@types/hast@^3.0.5":
   version "3.0.5"
@@ -2118,6 +2140,14 @@ media-typer@^1.1.0:
   resolved "https://registry.yarnpkg.com/media-typer/-/media-typer-1.1.1.tgz#6f035400dfe3ab9d5607bc77546ce30cc2f9c6b8"
   integrity sha512-yz3xRaG20c6/BOzvYoDaGtPmGscs7YivItZEEqe6GbwNfHuxu9YNmvnEkMzKldAGY4/80pRcQRZSEnhquk9XuQ==
 
+mediabunny@^1.66.0:
+  version "1.66.5"
+  resolved "https://registry.yarnpkg.com/mediabunny/-/mediabunny-1.66.5.tgz#695a1f2f57b1b66f01edbf9d985b8b1726187db4"
+  integrity sha512-g2H+TdA0cKszM4ZKae9JszxWKLUpmte1Je/F9TY5Et0uO9a6k82V7HGrI3X9RT6ILFOK3Vi2nB9SjifWn5yyPw==
+  dependencies:
+    "@types/dom-mediacapture-transform" "^0.1.11"
+    "@types/dom-webcodecs" "0.1.13"
+
 merge-descriptors@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/merge-descriptors/-/merge-descriptors-2.0.0.tgz#ea922f660635a2249ee565e0449f951e6b603808"
@@ -3201,10 +3231,10 @@ yaml@^2.9.1:
   resolved "https://registry.yarnpkg.com/yaml/-/yaml-2.9.1.tgz#c16233fb31944e705cfefaff38795587f57588ce"
   integrity sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==
 
-zenn-cli@^0.5.15:
-  version "0.5.15"
-  resolved "https://registry.yarnpkg.com/zenn-cli/-/zenn-cli-0.5.15.tgz#909abcf233f4b95845803dc59e1b500ccfcac524"
-  integrity sha512-cSNtFx/b9o2gEh9QxGT3m+qKLd431tzPvio3/IsIRMis6Y0OhkKo2xFIizZjZ7qxpSOuxNGoEuqdFdgO8BJcFQ==
+zenn-cli@^0.5.17:
+  version "0.5.17"
+  resolved "https://registry.yarnpkg.com/zenn-cli/-/zenn-cli-0.5.17.tgz#f9f7436e850a4cc87f8d956498da03e1aa408a8f"
+  integrity sha512-5VU3mAqXkZfuSnRc6Ze90mJHJLOrLtWS8uxFV3RF3NWPcjB5QfAQqtG9z7gfhp0KDXXM7VdbgyhEqPzn+v9oCQ==
   dependencies:
     "@ai-sdk/amazon-bedrock" "^5.0.123"
     "@ai-sdk/anthropic" "^4.0.87"
@@ -3214,6 +3244,7 @@ zenn-cli@^0.5.15:
     "@ai-sdk/openai" "^4.0.101"
     "@aws-sdk/credential-providers" "^3.1156.0"
     "@azure/identity" "^4.14.1"
+    "@mediabunny/aac-encoder" "^1.66.0"
     "@openrouter/ai-sdk-provider" "^3.1.0"
     "@secretlint/node" "^13.0.6"
     "@secretlint/secretlint-rule-preset-recommend" "^13.0.6"
@@ -3228,17 +3259,18 @@ zenn-cli@^0.5.15:
     fs-extra "^11.3.2"
     image-size "^2.0.2"
     js-yaml "^5.2.1"
+    mediabunny "^1.66.0"
     node-fetch "^3.3.2"
     open "^11.0.4"
     package-manager-detector "^1.6.0"
     ws "^8.18.3"
-    zenn-markdown-html "0.5.15"
+    zenn-markdown-html "0.5.17"
     zod "^4.6.7"
 
-zenn-markdown-html@0.5.15:
-  version "0.5.15"
-  resolved "https://registry.yarnpkg.com/zenn-markdown-html/-/zenn-markdown-html-0.5.15.tgz#a3ed5d248bb0b5acf53f590fd7688f0b6bf0ce27"
-  integrity sha512-2k1SMYdUtrMJhkPeYezSUtqNjcmsEFJUKCwwzM85ohUWpvbCnkxNrp2Wa/wAh+BmsIK+SUdKwGAoq5zFmFvxmg==
+zenn-markdown-html@0.5.17:
+  version "0.5.17"
+  resolved "https://registry.yarnpkg.com/zenn-markdown-html/-/zenn-markdown-html-0.5.17.tgz#c2821af17c49d896a57b81c6b7730f3e937bf05a"
+  integrity sha512-HSQ09hNAunY5lq3+HqLt8oYy04fieb5bj1Ia20sP/uRSgXzSsMKFmrAKBR8LawB9TLLzdokI482kVI3hBTw0+w==
   dependencies:
     cheerio "1.2.0"
     markdown-it "^15.0.3"
